@@ -1,0 +1,6 @@
+{
+  "name": "NEXTGEN SOCIAL",
+  "description": "Global social media platform featuring real-time news feed, 24-hour stories, WebSocket Messenger, verified referral ecosystem, creator monetization, advertising management, and a role-verified Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
